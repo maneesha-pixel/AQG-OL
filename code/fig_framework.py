@@ -1,0 +1,28 @@
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch
+fig, ax = plt.subplots(figsize=(12, 5.2), dpi=220); ax.set_xlim(0,120); ax.set_ylim(0,52); ax.axis("off")
+def box(x,y,w,h,t,c):
+    ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle="round,pad=0.4,rounding_size=1.2",fc=c,ec="#333",lw=0.8))
+    ax.text(x+w/2,y+h/2,t,ha="center",va="center",fontsize=7.6,wrap=True)
+def arr(x1,y1,x2,y2): ax.annotate("",(x2,y2),(x1,y1),arrowprops=dict(arrowstyle="->",lw=0.9,color="#333"))
+A="#dbe9f6"; B="#fde2c8"; C="#d9f0d3"; D="#eee"
+ax.text(2,49,"Data layer",fontsize=9,weight="bold"); ax.text(30,49,"Neural generation track",fontsize=9,weight="bold")
+ax.text(30,4.3,"Graph data science track",fontsize=9,weight="bold"); ax.text(96,49,"Evaluation",fontsize=9,weight="bold")
+box(2,38,20,7,"SciQ (13,679 MCQs\n+ support passages)",D)
+box(2,26,20,8,"G.C.E. O/L Science past\npapers 2016–2024\n(OCR → cleaned MCQs)",D)
+box(2,14,20,7,"O/L Science textbook\npassages (English medium)",D)
+box(30,38,22,7,"Stage 1: fine-tune T5-small\non SciQ (context → question)",A)
+box(56,38,22,7,"Stage 2: curriculum adaptation\non O/L exam items",A)
+box(56,27,22,7,"Prompted generation from\ntextbook chunks (beam search)",A)
+box(30,9,22,10,"Science Concept Graph (SCG)\nconcept co-occurrence,\nPPMI-weighted edges",B)
+box(56,13,22,6,"Centrality + Louvain\ntopic communities",B)
+box(56,4,22,7,"Graph distractor ranking\n(PPR, SVD embedding, hybrid)",B)
+box(94,36,22,9,"Structural validity,\nqualitative & expert review,\nerror analysis",C)
+box(94,20,22,9,"Distractor ranking vs gold\n(Recall@k, MRR, bootstrap CI)",C)
+box(94,6,22,9,"Curriculum coverage &\nquestion-redundancy graph\n(O/L items)",C)
+arr(22,41.5,30,41.5); arr(52,41.5,56,41.5); arr(22,30,56,38.5); arr(67,38,67,34); arr(22,17.5,56,30)
+arr(22,40,30,17); arr(22,29,30,15); arr(52,15,56,16); arr(52,12,56,8)
+arr(78,30.5,94,39); arr(78,7.5,94,24); arr(78,16,94,10); ax.annotate("",(78.6,29),(78.6,8),arrowprops=dict(arrowstyle="->",lw=0.9,color="#a0522d",connectionstyle="arc3,rad=0.25"))
+ax.text(81.5,19,"ranked\ndistractors",fontsize=6,style="italic",color="#a0522d")
+fig.savefig("fig1_framework.png",bbox_inches="tight"); print("ok")
