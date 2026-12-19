@@ -13,8 +13,11 @@ data/
   mcql/raw/        MCQL questions as released by Liang et al. (2018)
   mcql/splits/     de-duplicated MCQL items with the 80/10/10 split used in the paper (seed 42)
 code/
-  gds_v2.py        all graph experiments (graph build, rankers, LTR, ablations, O-Level analysis, figures)
-  fig_framework.py framework diagram (Figure 1)
+  gds_v2.py           all graph experiments (graph build, rankers, LTR, ablations, O-Level analysis, figures)
+  make_mcql_splits.py re-creates data/mcql/splits from the raw MCQL files
+  plot_mrr.py         Figure 4 (MRR comparison) from results/results_v2.json
+  fig_framework.py    framework diagram (Figure 1)
+  legacy/             first prototype of the graph pipeline (not used for the reported results)
 results/
   results_v2.json  all numbers reported in the paper
   figures/         figures used in the paper
@@ -42,7 +45,9 @@ All data in this repository are for non-commercial research use. If you use them
 ```bash
 pip install -r requirements.txt
 python -c "import nltk; nltk.download('wordnet')"
-python code/gds_v2.py          # about 15 minutes on a laptop CPU; writes results/rerun/
+python code/make_mcql_splits.py   # optional: rebuilds the MCQL split files
+python code/gds_v2.py             # about 15 minutes on a laptop CPU; writes results/rerun/
+python code/plot_mrr.py           # Figure 4
 ```
 
 All random seeds are fixed (42).
