@@ -1,0 +1,201 @@
+year,qno,subject,subject_conf,visual_dependent,n_concepts,communities,concepts
+2017,1,biology,0.811,False,3,C2;C6,grass; gymnosperm; plants
+2017,2,physics,0.926,False,2,C1;C4,2 kg; force
+2017,3,biology,0.98,False,8,C2;C3;C5,excretion; human; kidney; lungs; nitrogenous; nose; organ; skin
+2017,4,biology,0.433,False,11,C1;C2;C5,alcohol; copper; ethyl; heterogeneous; mixed; mixture; substances; sugar; sulphate; water; wheat
+2017,5,biology,0.888,False,9,C1;C5,aerobic; aerobic respiration; complex; energy; mitochondrion; nucleus; organelles; respiration; ribosome
+2017,6,chemistry,0.589,False,4,C1,al; basic; mgo; oxides
+2017,7,biology,0.886,True,13,C1;C2;C3;C4;C5,1 a; animal; connective; connective tissue; diagram; epithelial; epithelial tissue; muscle; muscle tissue; nervous; nervous tissue; sn; tissue
+2017,8,physics,0.945,False,9,C1;C2;C4;C5,electric; energy; light; light energy; mechanical; mechanical energy; thermal; thermal energy; transformations
+2017,9,biology,0.952,False,11,C1;C2;C5;C6;C7,acids; biochemical; biochemical reactions; enzymes; fatty; fatty acids; hormones; organisms; reactions; take place; water
+2017,10,chemistry,0.405,False,12,C1;C2;C4;C5;C6,2 1; competition; couple; direction; directions; forces; opened; opposite; pulling; pushing; same direction; two groups
+2017,11,chemistry,0.929,False,9,C1;C6,ab; al; atomic; atomic number; electrons; ion; number of electrons; number of protons; protons
+2017,12,biology,0.556,False,2,C1,h 3; notation
+2017,13,biology,0.791,True,10,C1;C2;C4;C5;C6,adaptations; dispersal; hairs; patterns; plant; seeds; shells; structures; the seeds; wind
+2017,14,chemistry,0.66,False,10,C1;C2,certain; co; compound; covalent; covalent compound; hcl; in water; ionized; oh; water
+2017,15,biology,0.948,False,10,C2;C3;C5;C7,adrenal; body; endocrine; endocrine glands; glands; glucagon; human; pancreas; pituitary; thyroid
+2017,16,chemistry,0.892,True,8,C1;C6,calcium; electrolysis; elements; extraction; lead; physical; potassium; suitable
+2017,17,physics,0.922,False,12,C2;C4;C5;C6,ab; displacement; east; ground; horizontal; line; motion; moved; north; paths; straight; straight line
+2017,18,physics,0.554,True,14,C1;C3;C4;C6;C7,2s; a situation; an image; concave; convex; flower; image; lens; mirror; plane; plane mirror; taken; vertical; white
+2017,19,physics,0.997,False,21,C1;C3;C4;C5;C6,a crest; crest; distance; energy; equal; length; mechanical; mechanical waves; medium; necessary; propagate; propagation; substance; transmission; transverse; transverse wave; transverse waves; trough; wave; wave length; waves
+2017,20,biology,0.774,False,8,C1;C2;C7,nacl; precipitate; production; salt; salts; sea; sea water; water
+2017,21,biology,0.944,False,8,C2;C5;C7,chains; deer; efficient; food; food chain; food chains; grass; tiger
+2017,22,chemistry,0.702,False,9,C1;C5,composition; concentration; glucose; mass; molecular; molecular mass; relative; solution; volume
+2017,23,biology,0.944,False,15,C1;C2;C3;C5;C6,acids; body; body temperature; cell; function; genetic; information; nucleic; nucleic acids; organisms; protein; protein synthesis; synthesis; temperature; the cell
+2017,24,chemistry,0.67,False,12,C1;C7,carbon; carbon monoxide; co; co 2; fe; gas; monoxide; products; range; reaction; temperature; temperature range
+2017,25,biology,0.967,False,18,C1;C2;C3;C5,absorbed; acids; amino; amino acids; blood; blood capillaries; capillaries; digestion; fructose; galactose; glycerol; human; intestine; products; small intestine; the blood; the small intestine; villi
+2017,26,biology,0.912,False,10,C2;C3;C5,balance; body; cerebellum; control; function; human; perception; respiration; stimuli; the body
+2017,27,physics,0.94,True,10,C1;C2;C4;C6,1 3; a situation; acceleration; gravitational; mass; pond; still; still water; water; wet
+2017,28,chemistry,0.933,False,9,C1,al; chemical; chemical reaction; cu; elements; fe; mg; reaction; zn
+2017,29,chemistry,0.937,True,19,C1;C3;C5;C7,80 c; a solid; cooling; crystals; diluting; dissolving; filtering; increasing; salt; sample; saturated; saturated solution; solid; solution; sugar; table salt; taken; temperature; the solution
+2017,30,physics,0.872,False,14,C1;C2;C3;C4;C6,a b; at night; bat; correct; dolphin; emitted; in the ocean; night; ocean; sound; the ocean; ultrasound; walking; waves
+2017,31,chemistry,0.769,False,15,C1;C2;C4;C6,a metal; aluminium; amounts; chloride; copper; hour; iron; lead; medium; metal; pink; potassium; seen; sodium; sodium chloride
+2017,32,biology,0.906,False,16,C1;C3;C4;C5;C6,a b; a nucleus; cells; cellular; central; central vacuole; cytoplasm; large central vacuole; nucleus; parenchyma; present; spaces; spherical; the cytoplasm; tissue; vacuole
+2017,33,physics,0.955,True,15,C1;C2;C3;C4,10 n; 15 n; action; actions; direction; equilibrium; force; forces; in equilibrium; line; lines; magnitude; newtons; resultant; under
+2017,34,biology,0.969,False,15,C1;C2;C3;C5;C6,ability; animalia; cells; chitin; decompose; eukaryotic; eukaryotic cells; fungi; kingdom; matter; organic; organism; plantae; protista; wall
+2017,35,physics,0.942,True,10,C1;C2;C4;C5,2 3; 3 4; cathode; force; instance; observed; ray; sound; sound wave; wave
+2017,36,physics,0.885,False,8,C1;C4;C6;C7,acceleration; child; gravity; mass; minutes; motion; taken; work
+2017,37,biology,0.691,True,13,C1;C2;C3;C5;C6;C7,down; drops; experiment; glass; heated; observations; period; stops; test; test tube; tube; vessel; water
+2017,38,physics,0.989,False,17,C1;C2;C3;C4;C5;C6,0 4; correct; distance; information; line; motion; moved; object; period; position; straight; straight line; the motion; total; total distance; uniform; velocity
+2017,39,physics,0.99,False,21,C1;C2;C3;C4;C6,ab; changing; conductor; correct; current; decreasing; direction; field; flow; force; increasing; magnetic; magnetic field; magnetic force; perpendicular; separately; straight; strength; the current; the magnetic field; x and y
+2017,40,biology,0.85,False,8,C1;C2;C4;C7,1 a; a b; development; energy; food; knowledge; sustainable; technology
+2018,1,biology,0.826,False,5,C1;C2;C4;C6,an example; blue; plant; seeds; water
+2018,2,physics,0.995,False,9,C1;C4,1 kg; 2 kg; 4 kg; force; fundamental; kg m; s 2; si; si unit
+2018,3,biology,0.539,False,9,C1;C2;C5,alcohol; clay; ethyl; homogeneous; homogeneous mixture; mixture; oil; water; wheat
+2018,4,physics,0.738,False,8,C1;C3;C4;C6,a switch; alternating; amplifier; current; signals; silicon; transistor; voltages
+2018,5,physics,0.949,False,11,C1;C3;C4,action; direction; equilibrium; force; forces; in equilibrium; lines; object; resultant; same direction; under
+2018,6,biology,0.988,False,12,C3;C5;C7,blood; blood cells; cells; filtration; glomerulus; glucose; kidneys; plasma; platelets; proteins; taking; urine
+2018,7,biology,0.852,False,8,C1;C2;C3;C5;C6,cell; division; functional; life; organelles; origin; structural; the cell
+2018,8,physics,0.93,False,11,C2;C4,bell; current; direct; direct current; electric; electromagnetic; electromagnetic induction; induction; magnetic; moving; phenomenon
+2018,9,biology,0.585,True,7,C1;C2;C5;C6,2 3; 3 4; adaptations; fruit; fruits; suitable; water
+2018,10,chemistry,0.448,False,9,C1;C4;C5,a b; band; catalyst; catalysts; chemical; chemical reaction; consumed; reactants; reaction
+2018,11,biology,0.468,False,2,C4;C5,a b; glycogen
+2018,12,physics,0.967,False,11,C1;C2;C3;C7,a liquid; block; density; equal; liquid; the density; the volume; total; volume; weight; wood
+2018,13,biology,0.99,False,12,C2;C3;C5;C6,food; functions; main; mechanical; phloem; phloem tissues; plant; support; tissues; translocation; xylem; xylem and phloem
+2018,14,chemistry,0.433,False,5,C1,co; extraction; iron; mgo; oxides
+2018,15,physics,0.931,False,10,C1;C3;C4;C5;C6,2 3; 3 4; alternating; capacitor; full; graphs; output; variation; voltage; wave
+2018,16,biology,0.467,False,10,C1;C2;C4;C6,1 1; 1 3; 1 4; 2 1; 2 2; 3 3; genotypes; organisms; phenotype; ratio
+2018,17,chemistry,0.85,False,12,C1;C7,4 5; adrenaline; atom; hormone; mass; molar; molar mass; molecular; molecular mass; molecule; ne; relative
+2018,18,chemistry,0.811,False,14,C1;C2;C4;C5,1 c; 3 c; a b; a b c; aqueous; aqueous solutions; concentration; equal; hcl; increasing; naoh; oh; ph; solutions
+2018,19,biology,0.934,False,16,C1;C2;C3;C4;C5;C6;C7,2 3; 3 4; attached; black; blue; days; green; leaf; me; open; paper; plant; starch; test; the leaf; white
+2018,20,chemistry,0.513,False,9,C1;C2;C5,acid; aqueous; aqueous solution; contained; hydrochloric; hydrochloric acid; oh; solution; species
+2018,21,chemistry,0.932,False,9,C1;C2;C4,1 4; 1 6; 2 6; atoms; co; mole; molecules; number of atoms; total
+2018,22,chemistry,0.793,False,13,C1;C2;C3;C5;C6,0 3; 0 5; 1 5; 2 1; 2h; 3s; balanced; chemical; dioxide; hydrogen; mole; moles; sulphur
+2018,23,biology,0.975,True,14,C1;C2;C4;C5;C6,1 a; animal; animal cells; band; cell; cells; chloroplast; cytoplasm; diagram; membrane; plant; seen; wall; zoos
+2018,24,biology,0.489,False,13,C1;C2;C4;C5,a b; acidic; acidic oxides; carbon; carbon dioxide; compounds; dioxide; gases; oxides; room temperature; sulphur; temperature; under
+2018,25,physics,0.599,True,9,C1;C4,1 a; a b; concave; conversion; convex; diagram; glass; lens; light
+2018,26,physics,0.811,False,10,C1;C2;C4;C6,convex; focal length; focus; focus of; instance; length; lens; the focus; twice; very small
+2018,27,biology,0.632,False,7,C1;C2;C3;C5;C7,animal; cold; glandular; limbs; mouth; observed; skin
+2018,28,biology,0.553,False,16,C1;C2;C4;C5;C7,carbon; carbon dioxide; dioxide; fraction; in phase; mole; mole fraction; outside; phase; phases; room temperature; soda; taken; temperature; the mole; water
+2018,29,biology,0.831,False,21,C1;C2;C3;C5,alveolar; carbon; carbon dioxide; carbon dioxide gas; cavity; dioxide; exchange; gas; gas exchange; human; living; lungs; nasal; nasal cavity; organisms; oxygen; oxygen gas; respiration; respiratory; surface; wall
+2018,30,chemistry,0.593,True,5,C1;C5,2s; elements; lewis; ne; structures
+2018,31,physics,0.926,False,11,C1;C2;C3;C4;C7,acceleration; at the point; ball; caused; glass; height; iron; momentum; surface; velocity; volume
+2018,32,biology,0.578,True,5,C1;C2;C4;C6,a b; correct; height; pressures; water
+2018,33,chemistry,0.82,False,7,C1,12 4; electrons; ion; neutrons; number of electrons; number of neutrons; symbol
+2018,34,biology,0.932,False,16,C1;C2;C3;C5;C6;C7,branch; cellular; characteristic; dry; egg; fertilized; fertilized egg; germination; growth; living; meat; plant; reproduction; respiration; seed; specimens
+2018,35,physics,0.968,False,11,C1;C3;C4;C6,a b; band; bulb; correct; current; electric; electrical; lamp; power; resistance; the current
+2018,36,physics,0.634,True,8,C1;C4;C5;C6,2 3; 3 4; diagram; equivalent; he; resistance; resistors; toy
+2018,37,biology,0.628,True,13,C1;C2;C3;C4;C5;C7,1 a; 3 c; close; diagram; flow; pressure; reducing; released; section; speed; structure; water; water flow
+2018,38,biology,0.918,False,14,C1;C2;C5,atmosphere; carbon; carbon dioxide; crops; decompose; dioxide; down; forest; growing; period; the atmosphere; timber; trees; vegetable
+2018,39,biology,0.769,False,6,C2,animals; endangered; plants; plants and animals; related; trade
+2018,40,biology,0.639,False,10,C1;C2;C4;C5;C6,eating; electric; energy; food; lamps; opened; reuse; suitable; waste; water
+2019,1,biology,0.989,False,5,C3;C5,cell; liver; organ; system; tissue
+2019,2,biology,0.872,False,10,C1;C2;C3;C6,balance; biological; carbon; carbon cycle; cycle; nitrogen; nitrogen cycle; phosphorus; water; water cycle
+2019,3,physics,0.973,False,5,C3;C4,displacement; distance; pressure; vector; work
+2019,4,chemistry,0.618,False,6,C1,atoms; co; composed; molecule; number of atoms; the highest
+2019,5,biology,0.832,True,9,C1;C2;C3;C4;C6,a rough; bulb; field; observing; se; stem; stems; study; underground
+2019,6,biology,0.988,False,19,C1;C3;C4;C5;C6;C7,antibodies; blood; blood cells; blood plasma; cells; correct; function; oxygen; pairs; phagocytosis; plasma; platelets; production; red; red blood cells; structure; transport; white; white blood cells
+2019,7,chemistry,0.777,False,9,C1;C6,atom; atomic; atomic mass; atoms; correct; iron; mass; mole; relative
+2019,8,chemistry,0.79,False,6,C1,bonds; cl; covalent; covalent bonds; hcl; molecules
+2019,9,biology,0.945,False,11,C1;C2;C3,body; cerebellum; cerebrum; cord; equilibrium; human; medulla; medulla oblongata; movements; spinal; spinal cord
+2019,10,biology,0.986,False,23,C1;C2;C3;C4;C5;C6,a b; a b c; carbon; carbon dioxide; cells; day; diffuse; dioxide; exchange; gaseous; gaseous exchange; gases; intercellular; leaves; night; oxygen; plant; plant leaves; plants; spaces; stomata; taking; various
+2019,11,physics,0.952,False,11,C2;C3;C4;C6,a man; acceleration; earth; gravity; man; moon; surface; the earth; the moon; the surface; weight
+2019,12,biology,0.883,False,5,C1;C5;C7,deficiency; vitamin; vitamin a; vitamin e; vitamin k
+2019,13,biology,0.953,False,15,C2;C3;C6;C7,fallopian; fallopian tube; female; female reproductive system; fertilization; human; ovaries; reproduction; reproductive; reproductive system; system; the female reproductive system; tube; uterus; vagina
+2019,14,chemistry,0.457,False,7,C1;C5,concentration; glucose; mass; molecular; molecular mass; relative; solution
+2019,15,physics,0.997,True,13,C1;C3;C4;C5;C6;C7,acceleration; correct; displacement; graph; is zero; moved; movement; object; retardation; s 2; seconds; velocity; velocity-time graph
+2019,16,biology,0.955,False,10,C1;C2;C5,added; alimentary canal; canal; duodenum; enzyme; food; intestine; large intestine; lipase; stomach
+2019,17,chemistry,0.864,False,12,C1;C2;C5,1 1; 2 2; 2 3; 3 4; balanced; decomposed; decomposition; gas; moles; oxygen; oxygen gas; potassium
+2019,18,physics,0.859,True,20,C1;C2;C3;C4;C5;C6,2 3; 3 4; battery; bulb; circuit; connected; constant; equal; equal length; instance; length; lights; points; resistance; the second; uniform; voltage; wire; wires; x and y
+2019,19,chemistry,0.956,False,12,C1,a solid; aqueous; band; chloride; crystals; electricity; molten; sodium; sodium chloride; solid; solution; substances
+2019,20,physics,0.467,True,11,C1;C2;C3;C4;C5;C7,2 3; 3 4; connected; damage; damaged; diagram; electricity; electronic; reversed; source; the source
+2019,21,chemistry,0.953,False,15,C1;C5;C6,acid; acidic; aqueous; aqueous solution; base; compound; ions; molecules; oh; oh ions; ph; ph value; salt; solution; weak
+2019,22,biology,0.979,False,9,C2;C3;C6,1 7; animal; animals; arthropoda; environmental; leech; phylum; species; study
+2019,23,physics,0.835,False,15,C1;C2;C3;C4;C5;C6,1 n; 10 m; 10 n; a man; atmospheric; atmospheric pressure; force; man; membrane; pressure; sea; sea level; the sea; tympanic; tympanic membrane
+2019,24,physics,0.867,False,8,C2;C4;C5;C7,current; efficiency; power; primary; secondary; the current; transformer; voltage
+2019,25,biology,0.99,False,11,C3;C5;C6,cells; cellulose; constipation; contained; glycogen; lactose; plant; plant cells; polysaccharide; prevent; starch
+2019,26,biology,0.942,False,9,C1;C2;C3;C5;C7,acid; healthy; present; salts; urea; uric; uric acid; urine; water
+2019,27,biology,0.583,False,8,C1;C5,carbon; carbon and hydrogen; cellulose; constituent elements; elements; hydrogen; polymer; rubber
+2019,28,physics,0.992,False,12,C2;C4,bell; conductor; current; direct; direct current; electric; field; force; magnetic; magnetic field; moving; transformer
+2019,29,chemistry,0.805,False,20,C1;C2;C4;C5;C6,1 c; 2h; a mixture; balanced; chromatography; combustion; components; distillation; ethene; extraction; fractional; fractional distillation; mineral; mixture; oil; oils; question; separate; solvent; steam
+2019,30,chemistry,0.705,False,6,C1;C2,combustion; ethene; mass; mass of water; mole; water
+2019,31,physics,0.542,True,11,C1;C5;C6,1 5; 2 3; 2h; 3 4; 8 c; combustion; correct; diagram; energy; energy level; ethene
+2019,32,physics,0.409,False,15,C1;C2;C3;C6,a man; at the base; base; chance; dissolving; fall; gas; greater; in water; man; swimming; temperature; temperature of water; the base; water
+2019,33,physics,0.91,False,11,C1;C2;C3;C4;C6,air; amplitude; emitted; frequency; length; propagates; sound; sound wave; velocity; wave; wave length
+2019,34,chemistry,0.454,False,11,C1;C2,added; certain; extraction; impurities; iron; limestone; melting; melting point; ore; temperature; the melting point
+2019,35,chemistry,0.609,False,7,C1;C2;C6,co; depletion; gas; gases; layer; ozone; ozone layer
+2019,36,chemistry,0.902,False,10,C1,atom; electrons; equal; greater; ion; neutrons; number of electrons; number of neutrons; number of protons; protons
+2019,37,physics,0.375,False,11,C1;C2;C3;C4;C5,certain; column; height; pressure; shape; the bottom; vertical; vessel; volume; water; water column
+2019,38,biology,0.988,False,13,C3;C4;C5;C7,blood; blood cells; cardiac; cardiac muscle; cells; muscle; muscle cells; red; red blood cells; skeletal; skeletal muscle; white; white blood cells
+2019,39,physics,0.954,False,19,C1;C2;C3;C4;C5,air; boiling; connected; constant; evaporation; invisible; liquid; liquid water; moves; remains; remains constant; speed; temperature; temperature of water; the air; two ways; visible; water; wind
+2019,40,biology,0.94,False,8,C1;C2;C4;C5,create; demand; direct; food; fuel; greater; people; transport
+2021,1,biology,0.964,False,6,C2;C3;C5,cell; heart; human; organ; system; tissue
+2021,2,chemistry,0.406,False,9,C1;C2;C5,butane; components; contained; ethane; gas; hydrocarbons; major; methane; propane
+2021,3,physics,0.75,False,3,C1;C4;C5,4 kg; oils; work
+2021,4,biology,0.808,False,7,C1;C3;C5,cardiac; cardiac muscle; cells; characteristic; muscle; muscle tissue; tissue
+2021,5,biology,0.891,True,10,C1;C2;C4;C6,a seed; animals; diagram; explosion; field; observed; seed; study; water; wind
+2021,6,physics,0.996,False,9,C1;C4;C6,acceleration; constant; displacement; distance; moving; object; retardation; uniformly; velocity
+2021,7,chemistry,0.944,False,12,C1;C3,atoms; ca; electrons; electrons and protons; equal; neutrons; number of electrons; number of neutrons; number of protons; protons; protons and neutrons; sum
+2021,8,physics,0.818,False,15,C1;C2;C3;C4,boiling; boiling point; capacity; cooling; density; excessive; generated; heat; heat capacity; high density; high specific heat; liquid; specific heat; specific heat capacity; water
+2021,9,biology,0.985,False,10,C2;C5,bile; bladder; digestion; duodenum; food; gall bladder; lipids; liver; necessary; pancreas
+2021,10,biology,0.908,False,13,C1;C2;C7,calcium; element; essential; gland; hormone; iodine; phosphorus; production; sodium; the thyroid; thyroid; thyroid gland; thyroxine
+2021,11,chemistry,0.622,True,19,C1;C2;C3;C5;C6;C7,3 5; 5 g; chloride; cl; concentration; contained; diagram; female; female reproductive system; mass; nacl; questions; reproductive; reproductive system; sodium; sodium chloride; solution; system; the female reproductive system
+2021,12,biology,0.859,False,7,C1;C6;C7,4 5; fallopian; fallopian tube; ovary; tube; uterus; vagina
+2021,13,biology,0.852,False,3,C6,a sperm; ovum; sperm
+2021,14,physics,0.804,False,5,C4,convex; image; mirror; object; virtual
+2021,15,chemistry,0.771,False,8,C1;C5,concentration; equal; hcl; increasing; naoh; nh 2; ph; solutions
+2021,16,chemistry,0.568,False,6,C1;C2;C4,carbon; carbon dioxide; co; constant; dioxide; molecules
+2021,17,chemistry,0.933,False,18,C1;C2;C5;C6,a molecule; atoms; carbon; carbon atoms; chemical; chemical formula; co; constituent elements; correct; elements; fertilizer; formula; hydrogen; hydrogen atoms; molecule; number of atoms; total; urea
+2021,18,biology,0.991,False,10,C2;C3;C5;C7,acids; amino; amino acids; components; filtrate; glucose; healthy; urea; urine; water
+2021,19,physics,0.992,False,15,C1;C2;C4;C6;C7,10 kg; 5 m; acceleration; acquired; air; falling; fruit; gravity; ground; height; mass; resistance; the ground; tree; velocity
+2021,20,biology,0.986,False,22,C1;C2;C3;C6,arteries; blood; blood circulation; body; circulation; contain; correct; heart; humans; left; left ventricle; lungs; once; oxygenated; oxygenated blood; pump; systemic; the body; the heart; twice; veins; ventricle
+2021,21,physics,0.67,True,7,C1;C4,equal; equivalent; lowest; magnitude; resistance; resistors; the lowest
+2021,22,biology,0.698,False,7,C3;C4;C5,a b; body; kidneys; organs; pancreas; skin; the body
+2021,23,biology,0.87,False,14,C1;C2;C3;C4;C6,bat; body; body temperature; environment; environmental; frog; graphs; indicate; organism; organisms; temperature; the body; the environment; varies
+2021,24,biology,0.495,False,6,C3;C4,1 a; a b; a b c; brightness; bulb; circuits
+2021,25,chemistry,0.826,False,8,C1;C3,an element; carbon; electricity; element; information; iron; oxygen; sulphur
+2021,26,biology,0.905,False,11,C2;C3,balance; body; brain; cerebellum; controls; functions; heart; heart beat; human; senses; the body
+2021,27,physics,0.627,False,9,C1;C4,energy; kinetic; kinetic energy; particles; reactant; reaction; reaction increases; temperature; temperature increases
+2021,28,chemistry,0.45,False,27,C1;C2;C3;C4;C5;C6,1 a; a river; air; applying; archimedes; balloon; dissolving; force; gas; glass; helium; helium gas; in the sea; juice; large mass; mass; moving; orange; orange juice; phenomena; principle; river; sea; seeds; sugar; the sea; upwards
+2021,29,physics,0.788,True,16,C1;C2;C3;C4;C5;C6,1 a; a b; a b c; a man; cylinder; cylindrical; diagram; direction; flight; force; lowest; man; points; section; suitable; upper
+2021,30,chemistry,0.49,False,18,C1;C2;C3;C4,a catalyst; catalyst; composition; conclusion; depends; each other; heated; hot; instantly; iron; nature; observations; physical; reactants; reaction; reactions; red; thin
+2021,31,biology,0.875,False,3,C2;C6,population; species; suitable
+2021,32,physics,0.889,False,5,C1;C5;C6,2 3; 3 4; base; correct; transistor
+2021,33,physics,0.973,True,16,C1;C2;C4;C6;C7,1 4; 10 cm; 2 4; 3 5; 5 cm; amplitude; certain; distance; length; surface; the surface; transverse; transverse wave; water; wave; wave length
+2021,34,chemistry,0.532,False,18,C1;C4;C5,a compound; aqueous; aqueous solution; cathode; cell; compound; concentration; current; direct; direct current; electrolyte; electrolytic cell; electroplating; high concentration; iron; metal; solution; the current
+2021,35,biology,0.475,False,17,C1;C2;C3;C4;C5;C7,2 2; 2 3; 3 3; 3 4; acid; added; addition; aqueous; balance; conical; excess; graphs; hydrochloric; hydrochloric acid; in excess; limestone; varies
+2021,36,physics,0.673,True,18,C1;C2;C3;C4;C6;C7,2 3; a b; a b c; bulbs; cooking; correct; difference; electric; energy; filament; houses; information; lamps; primary; questions; secondary; transformer; voltage
+2021,37,physics,0.431,False,6,C1;C2;C4,1 a; 3 c; energy; energy source; non-renewable; source
+2021,38,biology,0.7,False,7,C2;C4;C6,1 a; environment; houses; pollute; soil; the environment; water
+2021,39,biology,0.639,False,6,C2;C4;C5;C7,1 a; 3 c; air; cooking; inside; pollute
+2021,40,physics,0.41,False,8,C1;C2;C4;C7,1 a; 3 c; crisis; electricity; fuel; practical; solutions; taken
+2022,1,biology,0.957,False,8,C2;C3;C5,excretion; human; kidneys; liver; lungs; nitrogenous; organ; skin
+2022,2,chemistry,0.675,False,1,C3,pressure
+2022,3,biology,0.872,False,15,C1;C5,1 1; 2 1; acids; atoms; carbohydrates; combined; hydrogen; hydrogen and oxygen; lipids; nucleic; nucleic acids; oxygen; oxygen atoms; proteins; ratio
+2022,4,chemistry,0.898,False,18,C1;C6,atom; atomic; atomic numbers; atoms; correct; element; elements; equal; in the nucleus; mass; mass numbers; neutrons; nucleus; number of neutrons; number of protons; protons; the nucleus; two atoms
+2022,5,biology,0.97,False,9,C3;C4;C5;C6,complex; parenchyma; permanent; permanent tissue; plant; plant tissues; tissue; tissues; xylem
+2022,6,chemistry,0.504,False,15,C1;C2;C3;C4,chemical; conductor; current; electric; electric current; electron; flow; ion; metal; metallic; neutron; particle; proton; questions; zn
+2022,7,chemistry,0.809,False,7,C1,chemical; cu; cu 2; fe; metal; mg; pb
+2022,8,biology,0.482,False,6,C1;C4,chemical; combination; decomposition; displacement; reaction; single
+2022,9,biology,0.936,False,6,C2,animalia; fungi; heterotrophs; kingdoms; plantae; protista
+2022,10,physics,0.428,False,4,C1;C5,c c; repeating; rod; structures
+2022,11,biology,0.496,False,18,C1;C2;C3;C4;C6;C7,a rainbow; cutting; diamond; dispersion; formation; internal; light; optical; phenomenon; prism; rainbow; ray; rectangular; reflection; total; turning; white; white light
+2022,12,biology,0.925,False,11,C4;C5;C6,fertilization; flower; integument; ovary; ovules; seed; seed coat; seeds; sepals; the seed; turning
+2022,13,biology,0.832,False,9,C1;C3;C4;C5,cells; characteristic; muscle; muscle tissue; shaped; smooth; smooth muscle; striations; tissue
+2022,14,physics,0.967,False,8,C1;C4;C5,depends; frequency; mechanical; mechanical waves; medium; speed; wave; waves
+2022,15,chemistry,0.875,False,13,C1;C2;C3;C4,abundance; aluminium; boron; certain; crust; earth; element; in the earth; information; metallic; phosphorus; silicon; the earth
+2022,16,biology,0.715,False,7,C1;C2;C4;C5,2 3; 3 3; 3 4; animals; annelida; ecosystem; phylum
+2022,17,chemistry,0.84,False,8,C1;C3;C4,1 c; ca; compound; compounds; mass; mg; oh; oxygen
+2022,18,physics,0.925,False,11,C1;C3;C4;C6,advantage; applying; fixed; force; greater; handle; opening; reduction; rotation; work; work done
+2022,19,biology,0.958,False,11,C3;C5;C6;C7,gland; male; male reproductive system; penis; reproductive; reproductive system; seminal vesicles; sperms; system; testes; vesicles
+2022,20,chemistry,0.632,False,18,C1;C3;C6,at room temperature; atom; atoms; bonds; central; co; electron; electrons; gases; molecules; octet; pairs; present; room temperature; single; single bonds; temperature; the electron
+2022,21,physics,0.867,False,17,C1;C2;C3;C4;C7,a metal; conduction; convection; earth; heat; heat transfer; heated; hot; land; metal; radiation; sea; sun; tea; the earth; the sun; transfer
+2022,22,biology,0.988,False,10,C3;C5;C7,adrenaline; body; bones; function; growth; hormone; males; metabolic; spermatogenesis; the body
+2022,23,biology,0.608,False,7,C1;C4;C5,2 2; 2 3; 3 3; 3 4; moles; oxygen; oxygen o
+2022,24,physics,0.681,False,6,C2;C4;C7,current; primary; secondary; the current; transformer; voltage
+2022,25,biology,0.926,False,16,C1;C2;C3;C4;C5,a b; acid; aerobic; aerobic respiration; anaerobic; anaerobic respiration; animal; animal cells; atp; cells; energy; lactic; lactic acid; respiration; stored; taking
+2022,26,physics,0.954,True,10,C2;C3;C4,100 m; 50 m; beginning; certain; displacement; graph; motion; object; the motion; velocity-time graph
+2022,27,physics,0.414,False,6,C1;C2;C4,catalysts; chemical; chemical reactions; period; reactions; shorter
+2022,28,physics,0.955,True,21,C1;C2;C3;C4;C5;C6,1 a; ball; changing; direction; down; falling; forward; fruit; ground; law; maximum; motion; moving; newton; phenomena; questions; running; the ground; third law; tree; velocity
+2022,29,biology,0.867,False,8,C1;C2;C4,carbon; carbon dioxide; chlorophyll; dioxide; light; need; photosynthesis; water
+2022,30,biology,0.656,True,9,C1;C2,alcohol; aqueous; ethyl; iodine; koh; ne; solution; substance; water
+2022,31,chemistry,0.609,False,5,C1;C4;C5,0 1; 1 c; glucose; mass; solution
+2022,32,physics,0.987,True,11,C1;C2;C3;C4;C7,beginning; constant; continuously; force; frictional; frictional force; horizontal; increased; maximum; object; plane
+2022,33,biology,0.755,False,18,C1;C2;C4;C5;C6;C7,1 a; 3 4; a b; a b c; arrangement; arrangements; clean; corrosion; cu; days; iron; nails; observed; plate; study; vinegar; water; wires
+2022,34,chemistry,0.357,True,13,C1;C3;C4;C6,a b; a b c; brightness; bulb; circuit; connected; measured; metal; thick; thin; wire; wires; x and y
+2022,35,physics,0.974,False,16,C1;C2;C3;C4,1 1; 10 m; 2 1; acceleration; atmospheric; atmospheric pressure; barometer; column; density; gravity; height; kg m; pressure; vertical; water; water column
+2022,36,chemistry,0.68,False,7,C1,aqueous; aqueous solution; chemical; co; compound; ions; solution
+2022,37,biology,0.651,True,12,C1;C2;C4;C6,3 s; a p; carnivore; correct; ecosystem; food; food web; herbivore; r 1; seen; terrestrial; web
+2022,38,biology,0.491,False,19,C1;C2;C3;C4;C5;C7,action; coal; converting; electricity; energy; food; mineral; oil; power; production; renewable; renewable energy; resources; solar; solar energy; sustainable; waste; wind; wind power
+2022,39,biology,0.795,False,14,C1;C2;C6,2 1; 2 3; 3 2; acid; chemical; co; depletion; environmental; eutrophication; layer; ozone; ozone layer; rains; species
+2022,40,biology,0.698,False,15,C1;C2;C4;C5;C6;C7,atmospheric; biodiversity; carbon; concentration; deforestation; emergence; food; gases; greenhouse; greenhouse gases; invasive; inversely proportional; pair; species; temperature

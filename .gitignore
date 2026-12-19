@@ -1,0 +1,6 @@
+data/ol_papers/pdf/
+data/ol_papers/img/
+data/ol_papers/txt/
+data/ol_papers/ol_items.json
+results/rerun/
+__pycache__/

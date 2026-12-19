@@ -12,11 +12,18 @@ data/
   sciq/            SciQ train/valid/test (official release) + licence
   mcql/raw/        MCQL questions as released by Liang et al. (2018)
   mcql/splits/     de-duplicated MCQL items with the 80/10/10 split used in the paper (seed 42)
+  ol_papers/       item-level annotations of O/L Science Paper I 2017–2022 (year, question number, subject,
+                   concepts, communities); item texts are not redistributed (Department of Examinations copyright)
 code/
   gds_v2.py           all graph experiments (graph build, rankers, LTR, ablations, O-Level analysis, figures)
   make_mcql_splits.py re-creates data/mcql/splits from the raw MCQL files
   plot_mrr.py         Figure 4 (MRR comparison) from results/results_v2.json
   fig_framework.py    framework diagram (Figure 1)
+  ol_ocr.sh           OCR of the O/L Science papers (PDFs from public past-paper sites)
+  ol_parse.py         splits the OCR text into the 40 items of each Paper I
+  ol_temporal.py      temporal analysis: subject classifier, topic composition, permutation tests,
+                      Jensen–Shannon drift, Mann–Kendall/Sen trends, novelty, reuse, proxy comparison
+  ol_blueprint.py     question-slot (positional blueprint) analysis and novelty null model
   legacy/             first prototype of the graph pipeline (not used for the reported results)
 results/
   results_v2.json  all numbers reported in the paper
@@ -32,7 +39,7 @@ requirements.txt
 | MCQL | 7,556 unique MCQs (biology, chemistry, physics; 3,623 O-Level) | Liang et al. (2018), https://github.com/harrylclc/LTR-DG (commit 8880511) | No licence stated by the original authors; redistributed here for research use only, with attribution |
 | WordNet 3.0 | 82,115 noun synsets | Princeton University, via NLTK | WordNet 3.0 licence (not stored here; downloaded at run time) |
 
-The G.C.E. O/L Science past papers and textbook passages used to fine-tune the T5 generator are not included.
+The G.C.E. O/L Science past papers are publicly available on past-paper websites but are copyrighted by the Department of Examinations, Sri Lanka, so only derived annotations are included; the OCR and parsing scripts regenerate the item texts from the PDFs.
 
 All data in this repository are for non-commercial research use. If you use them, please cite the original dataset papers:
 
@@ -48,6 +55,10 @@ python -c "import nltk; nltk.download('wordnet')"
 python code/make_mcql_splits.py   # optional: rebuilds the MCQL split files
 python code/gds_v2.py             # about 15 minutes on a laptop CPU; writes results/rerun/
 python code/plot_mrr.py           # Figure 4
+
+# temporal analysis of O/L papers (place the PDFs in data/ol_papers/pdf/ first)
+bash code/ol_ocr.sh && python code/ol_parse.py
+python code/ol_temporal.py && python code/ol_blueprint.py
 ```
 
 All random seeds are fixed (42).

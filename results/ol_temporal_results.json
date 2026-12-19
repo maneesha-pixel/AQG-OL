@@ -1,0 +1,364 @@
+{
+ "n_items": 200,
+ "by_year": {
+  "2017": 40,
+  "2018": 40,
+  "2019": 40,
+  "2021": 40,
+  "2022": 40
+ },
+ "visual_dependent": 33,
+ "mapped": 200,
+ "mean_concepts": 10.905,
+ "communities": [
+  "energy, molecules",
+  "water, surface",
+  "body, blood",
+  "light, force",
+  "cells, cell",
+  "plant, size",
+  "disease, development"
+ ],
+ "subject_clf_macroF1_MCQLtest": 0.9476911581319655,
+ "subject_clf_acc_MCQLtest": 0.9538258575197889,
+ "subject_share": {
+  "biology": {
+   "2017": 0.45,
+   "2018": 0.5,
+   "2019": 0.375,
+   "2021": 0.425,
+   "2022": 0.5
+  },
+  "chemistry": {
+   "2017": 0.25,
+   "2018": 0.225,
+   "2019": 0.3,
+   "2021": 0.25,
+   "2022": 0.25
+  },
+  "physics": {
+   "2017": 0.3,
+   "2018": 0.275,
+   "2019": 0.325,
+   "2021": 0.325,
+   "2022": 0.25
+  }
+ },
+ "community_share": {
+  "2017": [
+   0.2987,
+   0.1713,
+   0.09,
+   0.1067,
+   0.1442,
+   0.1208,
+   0.0683
+  ],
+  "2018": [
+   0.2769,
+   0.1802,
+   0.0848,
+   0.164,
+   0.1511,
+   0.089,
+   0.054
+  ],
+  "2019": [
+   0.2946,
+   0.1633,
+   0.1312,
+   0.1,
+   0.1512,
+   0.115,
+   0.0446
+  ],
+  "2021": [
+   0.2192,
+   0.1733,
+   0.1258,
+   0.1837,
+   0.1187,
+   0.1212,
+   0.0579
+  ],
+  "2022": [
+   0.265,
+   0.1546,
+   0.1442,
+   0.1796,
+   0.1217,
+   0.0854,
+   0.0496
+  ]
+ },
+ "topic_year_chi2": 4.440136682291963,
+ "topic_year_perm_p": 0.7012597480503899,
+ "subject_year_chi2": 2.0468594217347955,
+ "subject_year_perm_p": 0.9788042391521695,
+ "consecutive_jsd": [
+  {
+   "pair": "2017\u20132018",
+   "jsd": 0.007265622584500551,
+   "null_mean": 0.011171366717358551,
+   "p": 0.6811594202898551
+  },
+  {
+   "pair": "2018\u20132019",
+   "jsd": 0.011297783228393067,
+   "null_mean": 0.01148505559297918,
+   "p": 0.44127936031984005
+  },
+  {
+   "pair": "2019\u20132021",
+   "jsd": 0.015306868951524291,
+   "null_mean": 0.012891919132929967,
+   "p": 0.31084457771114443
+  },
+  {
+   "pair": "2021\u20132022",
+   "jsd": 0.004918925302835923,
+   "null_mean": 0.013068380620253613,
+   "p": 0.8985507246376812
+  }
+ ],
+ "jsd_to_pooled": {
+  "2017": 0.004846815265121658,
+  "2018": 0.0029715378651094973,
+  "2019": 0.0047336711814332955,
+  "2021": 0.004531311302085204,
+  "2022": 0.0038617433240270295
+ },
+ "topic_entropy": {
+  "2017": 2.6495271820276516,
+  "2018": 2.63805318386759,
+  "2019": 2.6341501753543812,
+  "2021": 2.7157640220557915,
+  "2022": 2.6596174046866716
+ },
+ "mean_item_length": {
+  "2017": 49.775,
+  "2018": 51.575,
+  "2019": 42.875,
+  "2021": 43.325,
+  "2022": 48.1
+ },
+ "share_visual": {
+  "2017": 0.225,
+  "2018": 0.175,
+  "2019": 0.125,
+  "2021": 0.15,
+  "2022": 0.15
+ },
+ "trends": {
+  "subject:biology": {
+   "tau": 0.1,
+   "p": 1.0,
+   "sen_slope_per_exam": 0.006249999999999999,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "subject:chemistry": {
+   "tau": 0.1,
+   "p": 1.0,
+   "sen_slope_per_exam": 0.0,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "subject:physics": {
+   "tau": -0.1,
+   "p": 1.0,
+   "sen_slope_per_exam": -0.00416666666666667,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "community:C1 (energy, molecules)": {
+   "tau": -0.6,
+   "p": 0.22067136191984682,
+   "sen_slope_per_exam": -0.011614583333333331,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "community:C2 (water, surface)": {
+   "tau": -0.4,
+   "p": 0.4624327264504764,
+   "sen_slope_per_exam": -0.004062500000000014,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "community:C3 (body, blood)": {
+   "tau": 0.6,
+   "p": 0.22067136191984682,
+   "sen_slope_per_exam": 0.01593750000000002,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "community:C4 (light, force)": {
+   "tau": 0.4,
+   "p": 0.4624327264504764,
+   "sen_slope_per_exam": 0.014055059523809522,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "community:C5 (cells, cell)": {
+   "tau": -0.2,
+   "p": 0.80649594050734,
+   "sen_slope_per_exam": -0.0070486111111111305,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "community:C6 (plant, size)": {
+   "tau": -0.2,
+   "p": 0.80649594050734,
+   "sen_slope_per_exam": -0.00205357142857143,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "community:C7 (disease, development)": {
+   "tau": -0.4,
+   "p": 0.4624327264504764,
+   "sen_slope_per_exam": -0.004079861111111115,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "topic_entropy": {
+   "tau": 0.2,
+   "p": 0.80649594050734,
+   "sen_slope_per_exam": 0.004855314635557809,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "mean_item_length_words": {
+   "tau": -0.2,
+   "p": 0.80649594050734,
+   "sen_slope_per_exam": -0.7885416666666666,
+   "trend": "no trend",
+   "q_BH": 1.0
+  },
+  "share_visual_items": {
+   "tau": -0.5,
+   "p": 0.3122163883433191,
+   "sen_slope_per_exam": -0.015625,
+   "trend": "no trend",
+   "q_BH": 1.0
+  }
+ },
+ "concepts_per_year": {
+  "2017": 374,
+  "2018": 327,
+  "2019": 359,
+  "2021": 347,
+  "2022": 372
+ },
+ "novelty": {
+  "2017": null,
+  "2018": 0.691131498470948,
+  "2019": 0.5598885793871866,
+  "2021": 0.41786743515850144,
+  "2022": 0.4032258064516129
+ },
+ "jaccard_consecutive": {
+  "2017\u20132018": 0.16833333333333333,
+  "2018\u20132019": 0.18685121107266436,
+  "2019\u20132021": 0.22782608695652173,
+  "2021\u20132022": 0.1884297520661157
+ },
+ "core_concepts_all_years": [
+  "water",
+  "cells",
+  "energy",
+  "temperature",
+  "human",
+  "food",
+  "mass",
+  "carbon",
+  "electrons",
+  "force",
+  "elements",
+  "solution",
+  "concentration",
+  "glucose",
+  "object",
+  "current",
+  "electric",
+  "wave",
+  "equal",
+  "iron"
+ ],
+ "n_core": 28,
+ "concept_spread_mean_path": {
+  "2017": 1.8533333333333333,
+  "2018": 1.8733333333333333,
+  "2019": 1.8533333333333333,
+  "2021": 1.8366666666666667,
+  "2022": 1.8366666666666667
+ },
+ "near_duplicates": {
+  "0.4": {
+   "pairs": 4,
+   "cross_year_pairs": 4,
+   "items_with_cross_year_match": 8
+  },
+  "0.5": {
+   "pairs": 1,
+   "cross_year_pairs": 1,
+   "items_with_cross_year_match": 2
+  },
+  "0.6": {
+   "pairs": 0,
+   "cross_year_pairs": 0,
+   "items_with_cross_year_match": 0
+  }
+ },
+ "top_cross_year_pairs": [
+  {
+   "sim": 0.5142573659778947,
+   "a": "2019 Q24",
+   "b": "2022 Q24",
+   "a_text": "The power supplied to the primary coil of a transformer of 100% efficiency is 200W. If the voltage across its secondary coil is 10V, what is the current flowing",
+   "b_text": "In a transformer, the voltage supplied to the primary coil is 120 V while the voltage received \u2018 from the secondary coil is 12 V. If the current flowing through"
+  },
+  {
+   "sim": 0.47628454185741337,
+   "a": "2017 Q2",
+   "b": "2022 Q2",
+   "a_text": "What is the unit of the moment of force? (i) Jst (2) kg ms? 3) Nm (4) Nm?",
+   "b_text": "The unit of, pressure. is, 5 . . 3 . (1) Nm. (2) Nm\u2019. 3) Nm. 4 Nm. ."
+  },
+  {
+   "sim": 0.440658618463209,
+   "a": "2018 Q18",
+   "b": "2021 Q15",
+   "a_text": "Consider the following aqueous solutions of equal concentration. (a) NaOH (b) NH,OH (c) CH,COOH (d) HCl Select the option which indicates the increasing order o",
+   "b_text": "What is the increasing order of pH of four solutions of HCl, CH,COOH, NaOH and NH, of equal concentration? (1) HCl < CH,COOH < NaOH < NH, (2) HCl < CH,COOH < NH"
+  },
+  {
+   "sim": 0.40535112043636706,
+   "a": "2019 Q1",
+   "b": "2021 Q1",
+   "a_text": "Liver isa (1) cell. (2) tissue. (3) organ. (4) system.",
+   "b_text": "To which of the following organizational level does the human heart belong? (1) cell (2) tissue (3) organ (4) system"
+  }
+ ],
+ "mean_best_cross_year_similarity": 0.16748682032145376,
+ "mcql_olevel_share": [
+  0.3444,
+  0.1475,
+  0.1308,
+  0.1105,
+  0.1306,
+  0.076,
+  0.0601
+ ],
+ "jsd_SL_OL_vs_MCQL_OLevel": 0.00785689067575326,
+ "jsd_OL_bootstrap_95": 0.0025681358088804995,
+ "subject_share_SL_pooled": {
+  "biology": 0.45,
+  "chemistry": 0.255,
+  "physics": 0.295
+ },
+ "subject_share_MCQL_OLevel": {
+  "biology": 0.5056582942313,
+  "chemistry": 0.2475848744134695,
+  "physics": 0.24675683135523047
+ }
+}
