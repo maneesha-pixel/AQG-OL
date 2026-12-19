@@ -15,7 +15,6 @@ data/
 code/
   gds_v2.py        all graph experiments (graph build, rankers, LTR, ablations, O-Level analysis, figures)
   fig_framework.py framework diagram (Figure 1)
-evaluation/        scripts for the expert rating study and BLEU/ROUGE-L/BERTScore of the T5 generator
 results/
   results_v2.json  all numbers reported in the paper
   figures/         figures used in the paper
