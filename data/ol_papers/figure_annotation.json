@@ -1,0 +1,6 @@
+{"_note": "Manual annotation by visual inspection of the 2017-2022 Paper I scans: items that need a figure or table to be answered. Types: T table, G graph/plot, C circuit, A apparatus or scene, B biological drawing, S other schematic (ray diagram, chemical structure, food web).",
+ "2017": {"7":"B","16":"T","18":"S","27":"A","35":"G","37":"A","38":"T"},
+ "2018": {"9":"B","11":"T","12":"A","13":"T","15":"G","19":"B","23":"B","25":"S","28":"A","30":"S","32":"A","36":"C","37":"A"},
+ "2019": {"5":"B","6":"T","15":"G","18":"C","20":"C","22":"T","31":"G"},
+ "2021": {"5":"B","12":"B","13":"B","21":"C","23":"G","24":"C","29":"A","32":"T","33":"G","35":"G","37":"T","38":"T","39":"T","40":"T"},
+ "2022": {"10":"S","16":"T","26":"G","29":"A","30":"A","32":"A","33":"A","34":"C","37":"S"}}

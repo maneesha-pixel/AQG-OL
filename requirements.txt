@@ -7,3 +7,5 @@ lightgbm
 nltk
 matplotlib
 pymannkendall
+opencv-python-headless
+pytesseract
