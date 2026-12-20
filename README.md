@@ -13,7 +13,7 @@ data/
   mcql/raw/        MCQL questions as released by Liang et al. (2018)
   mcql/splits/     de-duplicated MCQL items with the 80/10/10 split used in the paper (seed 42)
   ol_papers/       item-level annotations of O/L Science Paper I 2017–2022 (year, question number, subject,
-                   concepts, communities), manual figure/table annotation and computer vision flags;
+                   concepts, communities), reference figure/table annotation (AI-assisted, verified by the authors) and computer vision flags;
                    item texts are not redistributed (Department of Examinations copyright)
 code/
   gds_v2.py           all graph experiments (graph build, rankers, LTR, ablations, O-Level analysis, figures)
@@ -27,7 +27,7 @@ code/
   ol_blueprint.py     question-slot (positional blueprint) analysis and novelty null model
   cv_layout.py        computer vision: figure and table detection on the scanned pages (Otsu, morphology,
                       connected components, Tesseract text masking) and assignment to questions
-  cv_analysis.py      evaluation against manual annotation; visual share by year, subject, position, type, topic
+  cv_analysis.py      evaluation against the reference annotation; visual share by year, subject, position, type, topic
   legacy/             first prototype of the graph pipeline (not used for the reported results)
 results/
   results_v2.json  all numbers reported in the paper
@@ -67,3 +67,7 @@ python code/cv_layout.py && python code/cv_analysis.py   # needs data/ol_papers/
 ```
 
 All random seeds are fixed (42).
+
+## Use of AI tools
+
+A generative AI assistant (Claude, Anthropic) helped write the analysis code and prepare the initial figure/table annotation (`data/ol_papers/figure_annotation.json`). The authors reviewed and ran all code and verified the annotation against the original scans; they take full responsibility for the content.

@@ -1,7 +1,7 @@
 """Visual-content analysis of O/L Science Paper I (2017-2022).
 
 Evaluates three ways of finding items that need a figure or table (text keywords, image-based layout
-detection, and their union, each with/without a shared-stimulus rule) against manual annotation, then
+detection, and their union, each with/without a shared-stimulus rule) against the reference annotation, then
 analyses the visual items by year, subject, question position, type and topic, and tests for figure
 reuse across years with perceptual hashing and ORB feature matching (RANSAC).
 """
